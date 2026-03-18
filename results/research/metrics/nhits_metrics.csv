@@ -1,0 +1,4 @@
+model_name,fold_id,metric_name,metric_value
+NHITS,fold_1,weighted_rmsle,0.691358872144734
+NHITS,fold_2,weighted_rmsle,0.7927076753356281
+NHITS,fold_3,weighted_rmsle,0.8959671863669609

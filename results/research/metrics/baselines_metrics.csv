@@ -1,0 +1,13 @@
+model_name,fold_id,metric_name,metric_value
+Naive,fold_1,weighted_rmsle,0.9588999891792755
+SeasonalNaive,fold_1,weighted_rmsle,0.8862937588279661
+AutoTheta,fold_1,weighted_rmsle,0.7391566100133219
+AutoETS,fold_1,weighted_rmsle,0.7160567825314441
+Naive,fold_2,weighted_rmsle,1.0323891032924066
+SeasonalNaive,fold_2,weighted_rmsle,0.9647663546713381
+AutoTheta,fold_2,weighted_rmsle,0.8295837926000145
+AutoETS,fold_2,weighted_rmsle,0.803832972743965
+Naive,fold_3,weighted_rmsle,1.2449307029637677
+SeasonalNaive,fold_3,weighted_rmsle,1.191115309292273
+AutoTheta,fold_3,weighted_rmsle,1.1009607268127415
+AutoETS,fold_3,weighted_rmsle,1.1119747242912883

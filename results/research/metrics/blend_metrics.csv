@@ -1,0 +1,4 @@
+model_name,fold_id,metric_name,metric_value
+Blend,fold_1,weighted_rmsle,0.6876423876703347
+Blend,fold_2,weighted_rmsle,0.7638478821536524
+Blend,fold_3,weighted_rmsle,0.8177527206955648

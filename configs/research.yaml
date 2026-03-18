@@ -1,0 +1,56 @@
+competition: favorita-grocery-sales-forecasting
+seed: 42
+history_start: 2016-08-01
+history_end: 2017-08-15
+forecast_horizon: 16
+catboost_origin_start: 2017-01-01
+catboost_origin_step_days: 7
+paths:
+  raw_dir: data/raw
+  processed_dir: data/research_processed
+  results_dir: results/research
+  models_dir: results/research/models
+  metrics_dir: results/research/metrics
+  submissions_dir: results/research/submissions
+features:
+  lags: [1, 2, 3, 7, 14, 28]
+  rolling_mean: [7, 14, 28]
+  rolling_std: [7, 28]
+  promo_count: [7, 14]
+  horizon_as_categorical: true
+nhits:
+  input_size: 56
+  max_steps: 300
+  early_stop_patience_steps: 50
+  batch_size: 128
+  scaler_type: robust
+  futr_exog:
+    - onpromotion
+    - is_holiday
+    - is_weekend
+    - dow_sin
+    - dow_cos
+    - is_payday
+  stat_exog:
+    - family_code
+    - class_code
+    - perishable
+    - cluster_code
+subset:
+  series_per_family: 60
+  min_history_days: 180
+  min_nonzero_days: 30
+  min_recent_sales: 1.0
+folds:
+  - id: fold_1
+    train_end: 2017-06-30
+    valid_start: 2017-07-01
+    valid_end: 2017-07-16
+  - id: fold_2
+    train_end: 2017-07-15
+    valid_start: 2017-07-16
+    valid_end: 2017-07-31
+  - id: fold_3
+    train_end: 2017-07-30
+    valid_start: 2017-07-31
+    valid_end: 2017-08-15

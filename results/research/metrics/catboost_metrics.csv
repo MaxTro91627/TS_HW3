@@ -1,0 +1,4 @@
+model_name,fold_id,metric_name,metric_value
+CatBoost,fold_1,weighted_rmsle,0.765409231072518
+CatBoost,fold_2,weighted_rmsle,0.8119412087853186
+CatBoost,fold_3,weighted_rmsle,0.8746564173313716
